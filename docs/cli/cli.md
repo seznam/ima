@@ -209,7 +209,7 @@ Disables custom CLI logging style in favor of default webpack CLI verbose. This 
 
 > `boolean = false`
 
-Disable/enable node [inspector](https://nodejs.org/en/docs/guides/debugging-getting-started) mode.
+Disable/enable node [inspector](https://nodejs.org/en/learn/getting-started/debugging) mode.
 
 ### --ignoreWarnings
 
